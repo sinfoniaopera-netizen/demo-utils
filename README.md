@@ -1,13 +1,13 @@
 # demo-utils
 
-A small collection of Python utiltites for everyday tasks.
+A small collection of Python utilities for everyday tasks.
 
-## Instalation
+## Installation
 
 ```bash
 pip install -r requirements.txt
 ```
 
-## Contibutting
+## Contributing
 
 Pull requests welcome. Please open an issue first to discuss what you would like to change.
